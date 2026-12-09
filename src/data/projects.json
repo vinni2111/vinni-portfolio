@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Project A",
+    "imageSrc": "projects/project.png",
+    "description": "This is a project of Quiz-Platform create,manage and play.",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://quizplatforms.netlify.app/",
+    "source": "https://github.com/vinni2111/Quiz-Platform.git"
+  },
+  {
+    "title": "Project B",
+    "imageSrc": "projects/project.png",
+    "description": "This is a project of Lottery-game .",
+    "skills": ["HTML5", "CSS3", "JavaScript"],
+    "demo": "https://lottery-game-green.vercel.app/",
+    "source": "https://github.com/vinni2111/LotteryGame.git"
+  }
+ 
+]
