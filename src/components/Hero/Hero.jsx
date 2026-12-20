@@ -17,7 +17,7 @@ export const Hero = () => {
         </a>
 
         <a href="/resume.pdf" download="My-Resume.pdf" target="_blank" rel="nooper noreferrer"
-        className={styles.resumeBtn}>Download cv</a>
+        className={styles.resumeBtn}>Download CV</a>
       </div>
       <img
         src={getImageUrl("hero/hero.png")}
